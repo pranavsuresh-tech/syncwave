@@ -7,7 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		B6052D932C9E5FCA00C87CBF /* NavigationTransitions in Frameworks */ = {isa = PBXBuildFile; productRef = B6052D922C9E5FCA00C87CBF /* NavigationTransitions */; };
 		B612A89D2CDDE6BE007957A5 /* ARKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B612A8942CDDE409007957A5 /* ARKit.framework */; };
 		B61C67672CE68BC70058B2BE /* RoomPlanCatalog.bundle in Resources */ = {isa = PBXBuildFile; fileRef = B61C67642CE68B4D0058B2BE /* RoomPlanCatalog.bundle */; };
 		B6388C0B2D72E49100EF2123 /* AlertToast in Frameworks */ = {isa = PBXBuildFile; productRef = B6388C0A2D72E49100EF2123 /* AlertToast */; };
@@ -157,7 +156,6 @@
 				B6D304542C7D3C8B0018C1FF /* PostgREST in Frameworks */,
 				B6D304562C7D3C8B0018C1FF /* Realtime in Frameworks */,
 				B6D304412C7D33000018C1FF /* Realtime in Frameworks */,
-				B6052D932C9E5FCA00C87CBF /* NavigationTransitions in Frameworks */,
 				B6D3043F2C7D33000018C1FF /* PostgREST in Frameworks */,
 				B6D304582C7D3C8B0018C1FF /* Storage in Frameworks */,
 				B6388C0B2D72E49100EF2123 /* AlertToast in Frameworks */,

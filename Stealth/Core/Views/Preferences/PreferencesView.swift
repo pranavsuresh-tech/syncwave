@@ -6,7 +6,6 @@
 //
 
 import SwiftUI
-import NavigationTransitions
 
 struct PreferencesView: View {
     @StateObject private var keychainVM = KeychainViewModel()

@@ -1,5 +1,4 @@
 import SwiftUI
-import NavigationTransitions
 
 struct ContentView: View {
     @AppStorage(AppStorageConstants.hasCompletedOnboarding.key) private var hasCompletedOnboarding: Bool = false
